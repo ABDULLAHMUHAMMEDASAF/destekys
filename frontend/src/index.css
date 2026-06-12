@@ -1,0 +1,44 @@
+:root {
+  /* --- CORES (RENKLER) --- */
+  --color-bg-main-start: #0f172a; /* Sizin bayıldığınız asil derin navy */
+  --color-bg-main-end: #020617; /* Aşağı doğru pürüzsüzce koyulaşan gece siyahı */
+  --color-border-light: rgba(255, 255, 255, 0.05); /* Parıltılı sınır çizgisi */
+
+  --color-text-main: #f8fafc;
+  --color-text-secondary: #64748b;
+  --color-accent: #38bdf8;
+
+  /* --- SIZES (BOYUTLAR) --- */
+  --sidebar-width: 16rem;
+  --navbar-height: 4.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /* Türkçe karakter barındırmayan temiz değişkenlerle linear-gradient */
+  background: linear-gradient(
+    180deg,
+    var(--color-bg-main-start) 0%,
+    var(--color-bg-main-end) 100%
+  );
+  color: var(--color-text-main);
+}

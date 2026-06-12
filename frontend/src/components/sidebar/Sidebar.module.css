@@ -1,0 +1,101 @@
+.sidebarContainer {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: var(--navbar-height) 1fr;
+  grid-template-areas: "logoArea" "menuArea";
+  /* padding: 0 1rem; */
+}
+
+.logoArea {
+  grid-area: logoArea;
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--color-accent);
+  border-bottom: 1px solid var(--color-border-light);
+  padding-left: 1.5rem;
+}
+
+.menuArea {
+  grid-area: menuArea;
+  padding-top: 1.5rem;
+  
+}
+
+.menuBaslik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 0.5rem;
+  color: var(--color-text-main);
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.menuBaslik:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: var(--color-accent);
+}
+
+.baslikMetni {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+}
+
+.modulIkonu {
+  font-size: 1.2rem;
+}
+
+.okSimgesi {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Ok simgesini Compass tarzı pürüzsüzce aşağı döndüren sihirli sınıf */
+.okDondu {
+  transform: rotate(90deg);
+  color: var(--color-accent);
+}
+
+.altMenuKutusu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+  padding-left: 1rem;
+}
+
+/* Alt menü linklerinin (NavLink) stili */
+.altLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.altLink:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+  color: var(--color-text-main);
+  padding-left: 1rem;
+}
+
+/* --- KRİTİK NAVLINK AKILLI CSS SINIFI --- */
+/* React Router o sayfaya girildiğinde bu .altLink etiketine ":global(.active)" sınıfını otomatik ekler */
+.altLink:global(.active) {
+  color: var(--color-accent) !important;
+  background-color: rgba(56, 189, 248, 0.08); /* Hafif arka plan parıltısı */
+  font-weight: 600;
+}
